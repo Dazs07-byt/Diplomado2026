@@ -1,0 +1,41 @@
+.morado{
+    background-color: purple;
+    color: white;
+    width: 100px;
+    height: 100px;
+    vertical-align: middle;
+    text-align: center;
+    border: solid black;
+    margin-top: -3px;
+}
+
+.celeste{
+    background-color: aqua;
+    color: black;
+    width: 100px;
+    height: 100px;
+    vertical-align: middle;
+    text-align: center;
+    border: solid black;
+    margin-top: -3px;
+    margin-left: 150px;
+
+}
+
+.gris{ 
+    background-color: gray;
+    color: black;
+    width: 100px;
+    height: 100px;
+    vertical-align: middle;
+    text-align: center;
+    border: solid black;
+    margin-top: -3px;
+    margin-left: 300px;
+
+
+}
+
+.posicion{
+    display: inline-block;
+}

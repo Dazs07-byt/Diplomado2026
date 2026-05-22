@@ -1,0 +1,32 @@
+.morado {
+    background-color: #c000ff;
+    width: 150px;
+    height: 150px;
+}
+
+.gris {
+    background-color: #808080;
+    width: 150px;
+    height: 150px;
+}
+
+.celeste {
+    background-color: #66faff;
+    width: 150px;
+    height: 150px;
+}
+
+.flotador-izquierdo {
+    float: left;
+}
+
+.flotador-derecho {
+    float: right;
+}
+
+.romper-flotador {
+    clear: both;
+}
+
+
+

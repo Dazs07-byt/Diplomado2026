@@ -1,0 +1,70 @@
+p {
+    color: #B200B9;
+} /* Selector etiqueta */
+
+.fondo{
+    background-color: #B200B9;
+} /* Selector clase */
+
+#centrar-texto {
+    text-align: center;
+} /* Selector Identificador */
+
+* {
+    front-style:italic;
+} /* Selector universal */
+
+p span {
+    background-color: black;
+    color: #ffffff;
+} /* Selector Descendiente */
+
+h3, small {
+    color: #07DACE;
+    background-color: #979797;
+} /* Combinacion de selectores */
+
+div>span {
+    color: black;
+    background-color: #B200B9;
+} /* Selector de hijos */
+
+a:active {
+    background-color: #0C00FF;
+} /* Efecto al pulsar la etiqueta a */
+
+a:link {
+    color: #FF0000;
+} /* Cambiar el color del enlace cuando no se ha ingresado al mismo */
+
+a:visited {
+    color: #505050;
+} /* Cambiar el color del enlace luego de que ya haya sido visitado */
+
+a:hover {
+    color: #00FF06;
+} /* Efecto al pasar el cursor del mouse sobre la etiqueta a */
+
+#p1::before{ 
+    content: 'A - CONTENIDO ANTES DEL PARRAFO - ';
+    color: #FF0000;
+}
+
+#p1::after {
+    content: ' - CONTENIDO DESPUES DEL PARRAFO - ';
+    color: #00FF06;
+}
+
+#p1::first-letter {
+    color: #000000;
+}
+
+#p1::first-line {
+    color: #0C00FF;
+}
+
+#p1::selection {
+    color: #ffffff;
+    background-color: #8D00B6;
+}
+

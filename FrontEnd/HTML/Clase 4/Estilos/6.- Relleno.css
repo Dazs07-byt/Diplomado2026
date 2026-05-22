@@ -1,0 +1,21 @@
+.celeste {
+    background-color: #66faff;
+}
+
+.gris {
+    background-color: #808080;
+}
+
+.morado {
+    background-color: #c000ff;
+}
+
+.relleno {
+    padding: 10px;
+    
+    /*  padding-top: Espacio interno arriba.
+        padding-botton: Espacio interno abajo.
+        padding-left: Espacio interno a la izq.
+        padding-right: Espacio interno a la derecha. */
+
+}
